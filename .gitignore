@@ -1,0 +1,29 @@
+# Python / FastAPI backend
+backend-app/venv/
+backend-app/__pycache__/
+backend-app/**/*.pyc
+backend-app/.env
+backend-app/.env.*
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Node / Next.js (if tracking build artifacts locally)
+frontend-app/node_modules/
+frontend-app/.next/
+frontend-app/.turbo/
+frontend-app/.env
+frontend-app/.env.*
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Misc
+.env
+.env.*
